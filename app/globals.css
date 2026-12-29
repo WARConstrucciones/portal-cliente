@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-inter);
+  --color-brand: #ff9933;
+  --color-ink: #000000;
+  --color-gray-1: #5a5a5a;
+  --color-gray-2: #929292;
+  --color-gray-3: #bebebe;
+  --color-gray-4: #dedede;
+  --color-line: #e6e6e6;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+  body {
+    background: #fff;
+    color: #000;
+    letter-spacing: -0.03em;
+  }
+  h1, h2, h3 {
+    font-weight: 700;
+    letter-spacing: -0.045em;
+  }
+  button, [role="button"] {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 2px solid #000;
+    outline-offset: 2px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, ::before, ::after { transition-duration: 0s !important; animation-duration: 0s !important; }
+  }
+}
+
+/* Vidrio: solo sobre fotos o contenido que pasa por detrás. */
+@utility glass {
+  background: rgb(255 255 255 / 0.22);
+  backdrop-filter: blur(40px);
+}
+@utility glass-light {
+  background: rgb(255 255 255 / 0.78);
+  backdrop-filter: blur(20px);
+}
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar { display: none; }
+}
