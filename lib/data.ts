@@ -90,7 +90,7 @@ export const company = {
   name: "WAR Construcciones",
   email: "info@warconstrucciones.com.ar",
   phone: "+54 9 11 6700-3847",
-  office: "Oficina: Jerónimo Salguero 2731, Buenos Aires.",
+  office: "Oficina: Jerónimo Salguero 2731, piso 3, of. 36, Buenos Aires.",
 };
 
 /** De la memoria descriptiva del edificio. */
